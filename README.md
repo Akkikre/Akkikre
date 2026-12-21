@@ -19,5 +19,5 @@ Hello, World! I'm a young backend developer obsessed with performance and effici
 
 - 📧 [Email](mailto:zelenkevichwork@gmail.com)
 - 𝕏 [Twitter](https://twitter.com/akkikre)
-- 💼 [LinkedIn](https://linkedin.com/in/https://www.linkedin.com/in/artem-zelenkevich-2b898a3b0/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/artemzelenkevich)
 - 🐙 [GitHub](https://github.com/Akkikre)
