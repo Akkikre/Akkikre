@@ -5,9 +5,9 @@ OS: Developer Edition
 Host: -
 Location: Minsk, Belarus
 Title: Backend developer
-Editor: VS Code
-Languages: Python | Git | Linux | Prompt engineering
-Learning: JavaScript, Node.js, Docker
+Editor: Zed
+Languages: Python | Git | Linux | Prompt engineering 
+Learning: Rust
 Uptime: Always coding ☕
 ```
 
